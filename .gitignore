@@ -1,0 +1,15 @@
+# WhatsApp sender logs — may contain phone numbers
+sent_messages.txt
+PyWhatKit_DB.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
